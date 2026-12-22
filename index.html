@@ -710,6 +710,31 @@
         font-size: 11px;
       }
     }
+
+    /* ====================
+   최근 활동 자동 표시
+==================== */
+#recent-activities > .recent-activity-link {
+  color: #000;
+  text-decoration: none;
+}
+
+/* 오른쪽 미리보기 이미지 */
+#recent-activities .recent-activity-preview {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* 키보드로 선택했을 때 표시 */
+#recent-activities > .recent-activity-link:focus-visible {
+  outline: 2px solid #3662ae;
+  outline-offset: 3px;
+}
   </style>
 </head>
 
@@ -740,384 +765,14 @@
 
       <hr class="home-divider">
 
-      <h2 class="news-title">최근 발매된 굿즈 소식</h2>
+<h2 class="news-title">최근 발매된 굿즈 소식</h2>
 
-      <p class="news-description">
-        누르면 각 굿즈의 공지 페이지로 이동합니다.<br>
-        (X(구 트위터), 인스타그램 등)
-      </p>
+<p class="news-description">
+  누르면 각 활동의 굿즈 리스트로 이동합니다.
+</p>
 
-      <div class="goods-news">
-
-        <!-- ========== 1번 굿즈 시작 ========== -->
-        <details class="goods-accordion">
-          <summary class="goods-summary">
-            <span class="goods-number">1</span>
-            <span class="goods-name accordion-title">
-              [ 포레스텔라 ]<br>
-              카니버 X 포레스텔<br>
-              콜라보 패키지
-            </span>
-            <span class="accordion-arrow" aria-hidden="true"></span>
-          </summary>
-
-          <hr class="goods-title-divider">
-
-          <div class="goods-detail">
-            <!-- ---------- 1-1번 제품 시작 ---------- -->
-            <div class="goods-detail-row">
-              <span class="goods-number">1</span>
-
-              <div class="goods-info">
-                <span class="goods-name">콜라보 패키지</span>
-
-                <div class="goods-info-buttons">
-                  <a
-                    class="goods-action-button"
-                    href="https://www.instagram.com/p/De_cqCkRfMu/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >공지글 보기</a>
-
-                  <button
-                    class="goods-action-button"
-                    type="button"
-                    disabled
-                  >(기능 추가 전)</button>
-
-                </div>
-              </div>
-
-              <div class="goods-photo-link">
-                <img
-                  class="goods-preview"
-                  src="https://drive.google.com/thumbnail?id=1qrKM48DZ9nu66knJoFhE8xhxyQJM2CVP&amp;sz=w1600"
-                  alt="카니버 포레스텔라 콜라보 패키지 미리보기"
-                  loading="lazy"
-                >
-              </div>
-            </div>
-            <!-- ---------- 1-1번 제품 끝 ---------- -->
-          </div>
-        </details>
-        <!-- ========== 1번 굿즈 끝 ========== -->
-
-
-        <!-- ========== 2번 굿즈 시작 ========== -->
-        <details class="goods-accordion">
-          <summary class="goods-summary">
-            <span class="goods-number">2</span>
-            <span class="goods-name accordion-title">
-              [ 포레스텔라 ]<br>
-              카니버 X 포레스텔<br>
-              넥텍 &amp; 드롭스토퍼
-            </span>
-            <span class="accordion-arrow" aria-hidden="true"></span>
-          </summary>
-
-          <hr class="goods-title-divider">
-
-          <div class="goods-detail">
-            <!-- ---------- 2-1번 제품 시작 ---------- -->
-            <div class="goods-detail-row">
-              <span class="goods-number">1</span>
-
-              <div class="goods-info">
-                <span class="goods-name">넥텍 &amp; 드롭스토퍼</span>
-
-                <div class="goods-info-buttons">
-                  <a
-                    class="goods-action-button"
-                    href="https://www.instagram.com/p/DeqPohRGFvv/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >공지글 보기</a>
-
-                  <button
-                    class="goods-action-button"
-                    type="button"
-                    disabled
-                  >(기능 추가 전)</button>
-                </div>
-              </div>
-
-              <div class="goods-photo-link">
-                <img
-                  class="goods-preview"
-                  src="https://drive.google.com/thumbnail?id=1mEQLtR6LEoHaI1c69bBggi4kVdjQGfso&amp;sz=w1600"
-                  alt="카니버 포레스텔라 콜라보 넥텍"
-                  loading="lazy"
-                >
-              </div>
-            </div>
-            <!-- ---------- 2-1번 제품 끝 ---------- -->
-          </div>
-        </details>
-        <!-- ========== 2번 굿즈 끝 ========== -->
-
-
-        <!-- ========== 3번 굿즈 시작 ========== -->
-        <details class="goods-accordion">
-          <summary class="goods-summary">
-            <span class="goods-number">3</span>
-            <span class="goods-name accordion-title">
-              [ 민규 ]<br>
-              2026 MONO DRAMA<br>
-              Sweet Escape MD
-            </span>
-            <span class="accordion-arrow" aria-hidden="true"></span>
-          </summary>
-
-          <hr class="goods-title-divider">
-
-          <div class="goods-detail">
-            <!-- ---------- 3-1번 제품 시작 ---------- -->
-            <div class="goods-detail-row">
-              <span class="goods-number">1</span>
-
-              <div class="goods-info">
-                <span class="goods-name">MD</span>
-
-                <div class="goods-info-buttons">
-                  <a
-                    class="goods-action-button"
-                    href="https://www.instagram.com/p/DdTkgByGnRB/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >공지글 보기</a>
-
-                  <button
-                    class="goods-action-button"
-                    type="button"
-                    disabled
-                  >(기능 추가 전)</button>
-                </div>
-              </div>
-
-              <div class="goods-photo-link">
-                <img
-                  class="goods-preview"
-                  src="https://drive.google.com/thumbnail?id=1EEnQ61wv3VtVdp4JU-vvjq0DpqG17iHH&amp;sz=w1600"
-                  alt="조민규 Sweet Escape MD 미리보기"
-                  loading="lazy"
-                >
-              </div>
-            </div>
-            <!-- ---------- 3-1번 제품 끝 ---------- -->
-          </div>
-        </details>
-        <!-- ========== 3번 굿즈 끝 ========== -->
-
-
-        <!-- ========== 4번 굿즈 시작 ========== -->
-        <details class="goods-accordion">
-          <summary class="goods-summary">
-            <span class="goods-number">4</span>
-            <span class="goods-name accordion-title">
-              [ 민규 ]<br>
-              2nd EP ALBUM<br>
-              Sweet Escape
-            </span>
-            <span class="accordion-arrow" aria-hidden="true"></span>
-          </summary>
-
-          <hr class="goods-title-divider">
-
-          <div class="goods-detail">
-            <!-- ---------- 4-1번 제품 시작 ---------- -->
-            <div class="goods-detail-row">
-              <span class="goods-number">1</span>
-
-              <div class="goods-info">
-                <span class="goods-name">TinCase ver.</span>
-
-                <div class="goods-info-buttons">
-                  <a
-                    class="goods-action-button"
-                    href="https://www.instagram.com/p/DciGlo-moGu/?"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >공지글 보기</a>
-
-                  <button
-                    class="goods-action-button"
-                    type="button"
-                    disabled
-                  >(기능 추가 전)</button>
-                </div>
-              </div>
-
-              <div class="goods-photo-link">
-                <img
-                  class="goods-preview"
-                  src="https://drive.google.com/thumbnail?id=1NtxfJFTuFj5QAS-f_t9GPHUhtDO1wLSG&amp;sz=w1600"
-                  alt="조민규 두 번째 미니앨범 스윗 이스케이프 틴케이스 미리보기"
-                  loading="lazy"
-                >
-              </div>
-            </div>
-            <!-- ---------- 4-1번 제품 끝 ---------- -->
-
-
-            <!-- ---------- 4-2번 제품 시작 ---------- -->
-            <div class="goods-detail-row">
-              <span class="goods-number">2</span>
-
-              <div class="goods-info">
-                <span class="goods-name">Kit ver.</span>
-
-                <div class="goods-info-buttons">
-                  <a
-                    class="goods-action-button"
-                    href="https://www.instagram.com/p/DciGhFpGmC0/?"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >공지글 보기</a>
-
-                  <button
-                    class="goods-action-button"
-                    type="button"
-                    disabled
-                  >(기능 추가 전)</button>
-                </div>
-              </div>
-
-              <div class="goods-photo-link">
-                <img
-                  class="goods-preview"
-                  src="https://drive.google.com/thumbnail?id=1f49zjGsDGL2DwonDSJbWd7G_w5baLLMx&amp;sz=w1600"
-                  alt="조민규 두 번째 미니앨범 스윗 이스케이프 키트 미리보기"
-                  loading="lazy"
-                >
-              </div>
-            </div>
-            <!-- ---------- 4-2번 제품 끝 ---------- -->
-
-
-            <!-- ---------- 4-3번 제품 시작 ---------- -->
-            <div class="goods-detail-row">
-              <span class="goods-number">3</span>
-
-              <div class="goods-info">
-                <span class="goods-name">Kitbetter 럭키드로우</span>
-
-                <div class="goods-info-buttons">
-                  <a
-                    class="goods-action-button"
-                    href="https://x.com/KiTalbum/status/2094696998201069971?s=20"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >공지글 보기</a>
-
-                  <button
-                    class="goods-action-button"
-                    type="button"
-                    disabled
-                  >(기능 추가 전)</button>
-                </div>
-              </div>
-
-              <div class="goods-photo-link">
-                <img
-                  class="goods-preview"
-                  src="https://pbs.twimg.com/media/HRHSSibaYAE15o4?format=jpg&amp;name=4096x4096"
-                  alt="조민규 스윗 이스케이프 키트베러 럭키드로우 공지 미리보기"
-                  loading="lazy"
-                >
-              </div>
-            </div>
-            <!-- ---------- 4-3번 제품 끝 ---------- -->
-
-
-            <!-- ---------- 4-4번 제품 시작 ---------- -->
-            <div class="goods-detail-row">
-              <span class="goods-number">4</span>
-
-              <div class="goods-info">
-                <span class="goods-name">Kitbetter Cafe 컵홀더</span>
-
-                <div class="goods-info-buttons">
-                  <a
-                    class="goods-action-button"
-                    href="https://x.com/KiTalbum/status/2097565674486763552?&amp;s=20"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >공지글 보기</a>
-
-                  <button
-                    class="goods-action-button"
-                    type="button"
-                    disabled
-                  >(기능 추가 전)</button>
-                </div>
-              </div>
-
-              <div class="goods-photo-link">
-                <img
-                  class="goods-preview"
-                  src="https://pbs.twimg.com/media/HRwFdJmbUAAhvXT?format=jpg&amp;name=large"
-                  alt="조민규 스윗 이스케이프 키트베러 컵홀더 공지 미리보기"
-                  loading="lazy"
-                >
-              </div>
-            </div>
-            <!-- ---------- 4-4번 제품 끝 ---------- -->
-          </div>
-        </details>
-        <!-- ========== 4번 굿즈 끝 ========== -->
-
-
-        <!-- ========== 5번 굿즈 시작 ========== -->
-        <details class="goods-accordion">
-          <summary class="goods-summary">
-            <span class="goods-number">5</span>
-            <span class="goods-name accordion-title">
-              [ 민규 ]<br>
-              2nd EP ALBUM<br>
-              Sweet Escape 청음회
-            </span>
-            <span class="accordion-arrow" aria-hidden="true"></span>
-          </summary>
-
-          <hr class="goods-title-divider">
-
-          <div class="goods-detail">
-            <!-- ---------- 5-1번 제품 시작 ---------- -->
-            <div class="goods-detail-row">
-              <span class="goods-number">1</span>
-
-              <div class="goods-info">
-                <span class="goods-name">관람객 대상 포스터</span>
-
-                <div class="goods-info-buttons">
-                  <a
-                    class="goods-action-button"
-                    href="https://www.instagram.com/p/DctB_dgmtfT/?"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >공지글 보기</a>
-
-                  <button
-                    class="goods-action-button"
-                    type="button"
-                    disabled
-                  >(기능 추가 전)</button>
-                </div>
-              </div>
-
-              <div class="goods-photo-link">
-                <img
-                  class="goods-preview"
-                  src="https://drive.google.com/thumbnail?id=1ar5o-8hZo5SAyBtp8SLDDv6eH6H_EaCF&amp;sz=w1600"
-                  alt="조민규 스윗 이스케이프 청음회 포스터 미리보기"
-                  loading="lazy"
-                >
-              </div>
-            </div>
-            <!-- ---------- 5-1번 제품 끝 ---------- -->
-          </div>
-        </details>
-        <!-- ========== 5번 굿즈 끝 ========== -->
+<!-- 리스트의 마지막 활동 5개가 자동으로 표시됩니다. -->
+<div id="recent-activities" class="goods-news"></div>
 
       </div>
     </section>
@@ -2627,5 +2282,117 @@
       renderRecent();
     })();
   </script>
+
+  <script>
+(() => {
+  const container = document.getElementById("recent-activities");
+  const activityGrid = document.querySelector(
+    "#list .activity-grid"
+  );
+
+  if (!container || !activityGrid) return;
+
+  /*
+    리스트 화면의 정렬 버튼을 누르기 전,
+    HTML에 등록된 원래 순서를 기준으로 가져옵니다.
+  */
+  const activities = [...activityGrid.children].filter(
+    (element) => {
+      return (
+        element.matches(".activity-card") &&
+        element.querySelector(".activity-image-link[href]") &&
+        element.querySelector(".activity-name")
+      );
+    }
+  );
+
+  /* 마지막 5개를 가져와 아래쪽 항목부터 표시 */
+  const recentActivities = activities.slice(-5).reverse();
+
+  const fragment = document.createDocumentFragment();
+
+  recentActivities.forEach((activity, index) => {
+    const originalLink = activity.querySelector(
+      ".activity-image-link"
+    );
+
+    const originalName = activity.querySelector(
+      ".activity-name"
+    );
+
+    const originalImage = activity.querySelector(
+      ".activity-image"
+    );
+
+    /* 카드 전체를 누르면 해당 활동 HTML로 이동 */
+    const card = document.createElement("a");
+
+    card.className =
+      "goods-accordion goods-summary recent-activity-link";
+
+    card.setAttribute(
+      "href",
+      originalLink.getAttribute("href")
+    );
+
+    /* 표시 번호 */
+    const number = document.createElement("span");
+
+    number.className = "goods-number";
+    number.textContent = index + 1;
+
+    /* 활동명: 기존 줄바꿈도 유지 */
+    const name = document.createElement("span");
+
+    name.className = "goods-name accordion-title";
+
+    function copyNameNodes(source, target) {
+      source.childNodes.forEach((node) => {
+        if (node.nodeType === Node.TEXT_NODE) {
+          target.append(
+            document.createTextNode(node.textContent)
+          );
+        } else if (node.nodeName === "BR") {
+          target.append(document.createElement("br"));
+        } else if (node.nodeType === Node.ELEMENT_NODE) {
+          copyNameNodes(node, target);
+        }
+      });
+    }
+
+    copyNameNodes(originalName, name);
+
+    card.append(number, name);
+
+    /* 리스트에 등록된 이미지를 미리보기로 사용 */
+    const src = originalImage?.getAttribute("src")?.trim();
+
+    if (src) {
+      const image = document.createElement("img");
+
+      image.className = "recent-activity-preview";
+      image.src = src;
+      image.alt = "";
+      image.loading = "lazy";
+
+      card.append(image);
+    } else {
+      const arrow = document.createElement("span");
+
+      arrow.textContent = "›";
+      arrow.setAttribute("aria-hidden", "true");
+      arrow.style.textAlign = "center";
+      arrow.style.color = "#3662ae";
+      arrow.style.fontSize = "24px";
+
+      card.append(arrow);
+    }
+
+    fragment.append(card);
+  });
+
+  container.replaceChildren(fragment);
+})();
+</script>
 </body>
 </html>
